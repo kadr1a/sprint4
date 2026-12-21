@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% load django_bootstrap5 %}
+{% block title %}{{ post.title }}{% endblock %}
+{% block content %}
+  {% include "includes/post_card.html" %}
+  {% include "includes/comments.html" %}
+{% endblock %}
